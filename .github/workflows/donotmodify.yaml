@@ -13,7 +13,7 @@ on:
 jobs:
   comment-pr:
     runs-on: ubuntu-latest
-    if: github.actor != 'supercartofante'
+    if: github.actor != 'supercartofante' && github.actor != 'carto-selfhosted-release[bot]'
     steps:
       - name: Checkout
         uses: actions/checkout@v3
